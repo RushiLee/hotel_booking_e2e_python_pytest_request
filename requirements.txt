@@ -1,0 +1,8 @@
+pytest>=8
+pytest-playwright
+allure-pytest
+requests
+jsonschema
+python-dotenv
+pytest-xdist
+truststore

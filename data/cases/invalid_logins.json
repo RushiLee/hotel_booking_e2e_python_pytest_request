@@ -1,0 +1,5 @@
+[
+  {"id": "TC02", "title": "wrong password", "username": "admin", "password": "wrong"},
+  {"id": "TC03", "title": "unknown user", "username": "unknown", "password": "password"},
+  {"id": "TC04", "title": "blank login", "username": "", "password": ""}
+]

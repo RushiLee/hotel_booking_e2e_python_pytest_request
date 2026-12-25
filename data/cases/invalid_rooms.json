@@ -1,0 +1,6 @@
+[
+  {"id": "TC13", "title": "price below limit", "change": {"roomPrice": 0}, "status": 400},
+  {"id": "TC14", "title": "price above limit", "change": {"roomPrice": 1000}, "status": 400},
+  {"id": "TC15", "title": "blank name", "change": {"roomName": ""}, "status": 400},
+  {"id": "TC16", "title": "unknown type", "change": {"type": "Penthouse"}, "status": 400}
+]

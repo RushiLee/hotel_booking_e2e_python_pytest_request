@@ -1,0 +1,20 @@
+[
+  {
+    "id": "TC38",
+    "title": "short phone",
+    "change": {"phone": "12345"},
+    "error": "Phone must be between 11 and 21 characters."
+  },
+  {
+    "id": "TC39",
+    "title": "short subject",
+    "change": {"subject": "Hey"},
+    "error": "Subject must be between 5 and 100 characters."
+  },
+  {
+    "id": "TC40",
+    "title": "short message",
+    "change": {"description": "Too short"},
+    "error": "Message must be between 20 and 2000 characters."
+  }
+]
